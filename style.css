@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+:root{--cream:#fffaf5;--blush:#f6e6e5;--pink:#e9c9ca;--rose:#b87882;--wine:#633748;--ink:#59444a;--muted:#987c80;--gold:#c5a47c}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 10% 10%,#fff 0,transparent 34%),linear-gradient(135deg,#fffaf5,#f6e8e7 55%,#f1dddd);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit}
+.ambient{position:fixed;border-radius:50%;filter:blur(2px);pointer-events:none;opacity:.35;z-index:0}
+.ambient-one{width:260px;height:260px;background:#edc9cc;top:-110px;right:-80px}
+.ambient-two{width:210px;height:210px;background:#e7d8c7;bottom:-100px;left:-90px}
+.app{position:relative;z-index:1;max-width:1100px;min-height:100svh;margin:auto;padding:20px}
+.screen{display:none;min-height:calc(100svh - 40px);animation:fadeIn .7s ease both}
+.screen.active{display:flex}
+.welcome{flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:45px 20px}
+.tiny-label,.eyebrow,.date,.topline,.tap-hint,.cards-progress,.small-note,.tap-envelope,.bottom-note{font-size:9px;letter-spacing:.22em;text-transform:uppercase}
+.tiny-label{color:var(--rose)}.tiny-label span{padding:0 9px;color:var(--gold)}
+.moon{font-size:38px;color:var(--gold);margin:23px 0 8px}
+.date{color:#a98788;font-size:9px}
+h1,h2,.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+h1{font-size:clamp(66px,12vw,112px);line-height:.77;letter-spacing:-.045em;color:var(--wine);margin:24px 0}
+h1 em,h2 em{font-weight:400;color:var(--rose)}
+.intro{max-width:410px;font-size:13px;line-height:2;color:#826b70;margin:10px auto 29px}
+.main-button{border:1px solid #b77d84;background:var(--wine);color:#fff9f5;border-radius:50px;padding:14px 24px 14px 28px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 25px #63374820;transition:.25s}
+.main-button span{font-size:15px;margin-left:14px}.main-button:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 14px 28px #63374830}.main-button:disabled{opacity:.45;cursor:not-allowed}
+.bottom-note{position:absolute;bottom:23px;color:#b28f91;font-size:8px}
+.garden,.letter-screen{flex-direction:column;align-items:center;padding:16px 12px 55px}
+.topline{width:100%;display:flex;justify-content:space-between;color:#aa858b;border-bottom:1px solid #e8d2d0;padding:13px 3px;font-size:8px}
+.section-heading{text-align:center;margin:44px auto 30px;max-width:560px}
+.eyebrow{color:var(--rose);font-size:8px}
+h2{font-size:clamp(45px,8vw,68px);line-height:.95;color:var(--wine);margin:12px 0}
+.subtext{font-size:12px;line-height:1.8;color:#92777c;max-width:390px;margin:12px auto}
+.flower-grid{width:100%;max-width:860px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;perspective:1200px}
+.flower-card{height:300px;border:0;padding:0;background:transparent;cursor:pointer;position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.75,.25,1);border-radius:160px 160px 18px 18px;outline-offset:5px}
+.flower-card.flipped{transform:rotateY(180deg)}
+.card-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border:1px solid #e5c9c8;border-radius:160px 160px 18px 18px;box-shadow:0 13px 28px #63374812}
+.card-front{background:linear-gradient(155deg,#fffaf5,#f0d9d9);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--rose)}
+.front-flower{font-size:58px;color:#b77b83;text-shadow:0 5px 15px #b77b8330}
+.front-word{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--wine);margin-top:18px}
+.tap-hint{font-size:7px;color:#a98788;margin-top:12px}
+.card-back{transform:rotateY(180deg);background:#fffaf5;display:flex;flex-direction:column}
+.card-back img{width:100%;height:54%;object-fit:cover}
+.card-copy{padding:12px 11px 15px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px;flex:1;justify-content:center}
+.card-copy b{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:500;color:var(--wine)}
+.card-copy small{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose)}
+.card-copy span{font-size:9px;line-height:1.55;color:#816b70;margin-top:3px}
+.cards-progress{color:#a58287;margin:27px 0 18px;font-size:8px}
+.envelope-next{margin-top:2px}
+.small-note{font-size:8px;letter-spacing:.12em;text-transform:none;color:#a98788;margin-top:15px}
+.letter-screen{padding-bottom:40px}
+.letter-screen .section-heading{margin-bottom:24px}
+.envelope{position:relative;width:230px;height:150px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 14px 20px #63374820);margin:20px 0 8px;transition:transform .3s}
+.envelope:hover{transform:translateY(-4px)}
+.envelope-paper{position:absolute;inset:0;background:#fffaf5;border:1px solid #dfc1c1;border-radius:5px}
+.envelope-paper:before{content:"";position:absolute;left:13px;right:13px;top:12px;bottom:12px;border:1px solid #f0dddd}
+.envelope-flap{position:absolute;inset:0;background:#e9caca;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .65s;z-index:2}
+.seal{position:absolute;z-index:3;top:54px;left:50%;transform:translateX(-50%);width:34px;height:34px;display:grid;place-items:center;background:#a96370;border-radius:50%;color:white;font-size:17px;box-shadow:0 3px 8px #63374830}
+.envelope.open .envelope-flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .seal{opacity:0;transition:.2s}
+.tap-envelope{color:#a98788;font-size:8px;margin:10px 0 20px}
+.letter{display:none;width:min(640px,100%);background:#fffaf5;border:1px solid #ead4d2;box-shadow:0 18px 45px #63374812;padding:30px clamp(22px,5vw,48px);font-family:'Cormorant Garamond',serif;font-size:20px;line-height:1.75;color:#70545b;animation:fadeIn .7s ease both}
+.letter.show{display:block}
+.letter p{margin:0 0 14px}.letter .letter-dear{font-size:26px;color:var(--wine)}
+.signature{text-align:right;color:var(--rose);font-style:italic;margin-top:22px!important}
+.signature span{color:#ad6875}
+.closing-line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;color:#9c747b;text-align:center;margin:35px 0 10px}
+.text-button{background:transparent;border:0;color:#9b747b;font-size:10px;letter-spacing:.1em;cursor:pointer;padding:12px}
+.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;color:#bd818a;opacity:.65;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.flower-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:620px}.flower-card{height:280px}}
+@media(max-width:560px){.app{padding:12px}.screen{min-height:calc(100svh - 24px)}.welcome{padding-bottom:60px}.flower-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:410px}.flower-card{height:270px}.flower-card:last-child{grid-column:1/-1;width:calc(50% - 6px);justify-self:center}.section-heading{margin:34px auto 25px}.card-copy{padding:9px 8px}.card-copy b{font-size:23px}.card-copy span{font-size:8px}.letter{font-size:18px;padding:25px 21px}}
+@media(max-width:360px){.flower-card{height:245px}.card-back img{height:50%}.card-copy b{font-size:21px}.card-copy span{font-size:7.5px}}

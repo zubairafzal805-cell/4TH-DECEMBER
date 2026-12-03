@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e8">
+  <title>A Little Garden for Noor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app">
+    <section class="welcome screen active" id="welcome">
+      <div class="tiny-label"><span>✧</span> A LITTLE SURPRISE FOR NOOR <span>✧</span></div>
+      <div class="moon">☾</div>
+      <p class="date">04 DECEMBER · A DAY MADE OF FLOWERS</p>
+      <h1>The Garden<br><em>of Your</em><br>Existence</h1>
+      <p class="intro">Some people make the world feel softer just by being in it. This little garden is for one of them.</p>
+      <button class="main-button" id="enterGarden">Walk into the garden <span>↗</span></button>
+      <div class="bottom-note">made with a little extra care ♡</div>
+    </section>
+
+    <section class="garden screen" id="garden">
+      <header class="topline"><span>04 · 12 · 2026</span><span>FOR NOOR ♡</span></header>
+      <div class="section-heading">
+        <p class="eyebrow">A collection of little reminders</p>
+        <h2>Flowers of <em>You</em></h2>
+        <p class="subtext">Turn each little card over. There's something lovely waiting inside.</p>
+      </div>
+      <div class="flower-grid">
+        <button class="flower-card" type="button" aria-label="Reveal kindness">
+          <span class="card-face card-front"><span class="front-flower">✿</span><span class="front-word">A little bloom</span><span class="tap-hint">tap to turn</span></span>
+          <span class="card-face card-back"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85" alt="Soft pink flowers"><span class="card-copy"><b>Kindness</b><small>The way you care</small><span>Your kindness is the sort of beauty that stays with people long after a moment has passed.</span></span></span>
+        </button>
+        <button class="flower-card" type="button" aria-label="Reveal your soul">
+          <span class="card-face card-front"><span class="front-flower">❀</span><span class="front-word">A little bloom</span><span class="tap-hint">tap to turn</span></span>
+          <span class="card-face card-back"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85" alt="White flowers"><span class="card-copy"><b>Your Soul</b><small>Beautiful within</small><span>There's a quiet loveliness in your soul — the kind that doesn't need to ask to be noticed.</span></span></span>
+        </button>
+        <button class="flower-card" type="button" aria-label="Reveal innocence">
+          <span class="card-face card-front"><span class="front-flower">✾</span><span class="front-word">A little bloom</span><span class="tap-hint">tap to turn</span></span>
+          <span class="card-face card-back"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=700&q=85" alt="Pink rose"><span class="card-copy"><b>Innocence</b><small>Your gentle side</small><span>Never lose that gentle, genuine part of you. It's one of the loveliest things about you.</span></span></span>
+        </button>
+        <button class="flower-card" type="button" aria-label="Reveal presence">
+          <span class="card-face card-front"><span class="front-flower">❁</span><span class="front-word">A little bloom</span><span class="tap-hint">tap to turn</span></span>
+          <span class="card-face card-back"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=700&q=85" alt="White flower"><span class="card-copy"><b>Presence</b><small>Simply being you</small><span>Sometimes a person's presence is enough to make an ordinary day feel a little brighter. That's a rare gift.</span></span></span>
+        </button>
+        <button class="flower-card" type="button" aria-label="Reveal your heart">
+          <span class="card-face card-front"><span class="front-flower">✿</span><span class="front-word">A little bloom</span><span class="tap-hint">tap to turn</span></span>
+          <span class="card-face card-back"><img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&w=700&q=85" alt="Romantic flowers"><span class="card-copy"><b>Your Heart</b><small>One of a kind</small><span>A beautiful heart makes even the simplest things feel meaningful. I hope you always know yours is valued.</span></span></span>
+        </button>
+      </div>
+      <p class="cards-progress" id="cardsProgress">0 of 5 little flowers discovered</p>
+      <button class="main-button envelope-next" id="toLetter" disabled>Open your little letter <span>♡</span></button>
+      <p class="small-note">Take your time. Every flower has a thought for you.</p>
+    </section>
+
+    <section class="letter-screen screen" id="letterScreen">
+      <header class="topline"><span>ONE LAST LITTLE THING</span><span>♡ NOOR</span></header>
+      <div class="section-heading">
+        <p class="eyebrow">A note tucked away for you</p>
+        <h2>A letter, <em>just for you</em></h2>
+        <p class="subtext">There's something waiting inside. Tap the envelope to open it.</p>
+      </div>
+      <button class="envelope" id="envelope" aria-label="Open the letter">
+        <span class="envelope-paper"></span><span class="envelope-flap"></span><span class="seal">♡</span>
+      </button>
+      <p class="tap-envelope" id="tapEnvelope">TAP TO OPEN</p>
+      <article class="letter" id="letter">
+        <p class="letter-dear">Dear Noor, 🤍</p>
+        <p>First of all, I want you to know how genuinely happy I am that your birthday is getting closer. 🥹🎂 I wish I could be there to make this day even more special for you, but even though I'm far away, I'm trying to do everything I possibly can from here, and maybe even a little more than that. 🫂</p>
+        <p>I've made a little wish for myself: until your birthday arrives, I want to give you something special every single day. 🌷 It doesn't have to be something big; even the smallest thing can become a beautiful memory when it's made with genuine care. I find so much happiness in creating these little surprises for you. Honestly, I wish I could do so much more, but there are things that distance simply doesn't let me do. 🦋</p>
+        <p>I just want to see you happy, Noor. Not just for a day, but in a way that life gives you so many reasons to smile that sadness barely finds a place in your days. 💗 I wish I could keep you like a delicate flower, surrounded by warmth, kindness and all the beautiful things you deserve. I hope life always treats your heart gently. 🌸</p>
+        <p>And if I could give you one gift, something far more precious than anything wrapped in a box, I would give you the ability to see yourself through my eyes. ✨ So that, even for a moment, you could see how special you are, how beautiful your little ways are, and how much there is to appreciate about you. Maybe then you'd finally understand just how precious you truly are. 🥹</p>
+        <p>Keep being you, Noor. You are someone worth celebrating, not just on your birthday, but every ordinary day too. ♡</p>
+        <p class="signature">With lots of good wishes <span>🤍</span></p>
+      </article>
+      <p class="closing-line">Some souls are gardens. They make beautiful things grow.</p>
+      <button class="text-button" id="backToGarden">↶ Visit the flowers again</button>
+    </section>
+  </main>
+
+  <div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
